@@ -1,0 +1,326 @@
+/* Style the header and content alignment */
+.header {
+  position: fixed;
+  top: 0;
+  background: radial-gradient(lightgreen, rgb(186, 241, 186));
+  height: 80px;
+  text-align: center;
+  font-size: 60px;
+  font-weight: bold;
+  color: black; /* Improved contrast */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 5px solid rgb(120, 200, 120); 
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); 
+  margin: 0px;
+  width: 100%;
+  z-index: 9998;
+
+  }
+
+  .logo {
+    position: fixed; /* Positions it relative to the document */
+    top: 0; /* Aligns logo to the top of the page */
+    left: 0; /* Aligns logo to the left of the page */
+    width: 100px;
+    height: auto; 
+    z-index: 10001;
+    margin-top: -10px;
+}
+  
+  /* Style the text size, font and alignment */
+  .header h1.text {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    flex: 1;
+    text-align: center;
+    margin: 0; 
+    font-family: "Times New Roman", Times, serif;
+  }
+
+/* website logo sizing */
+.logo img{
+  width: 100px;
+  height: 100px;
+}
+
+/* Set moving background image */
+body {
+    background-image: url("Images/about_usBackground.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0px;
+}
+
+/* sizing and colour for textblocks */
+.textblock{
+  background-color: #b4f7b0;
+  width: auto;
+}
+
+/* space between text box */
+.clearblock{
+  height: 45vw;
+  width: auto;
+}
+
+/* Fade in text styling */
+.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 2s ease-out, transform 3s ease-out;
+  display: inline;
+}
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Spacing for text boxes */
+.content {
+  max-width: 600px;
+  margin: 100px 0;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+p{
+  font-size: 5vw;
+  font-family: "Times New Roman", Times, serif;
+}
+ 
+h2{
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 5vw;
+ }
+
+/* Div containg all vet images styleing */
+.ImageInDiv{
+  height: 15vw;
+  width: 15vw;
+  border-radius: 25px
+}
+
+.about-section {
+  background: linear-gradient(to right, #d4fbd7, #e6ffe6);
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-container {
+  max-width: 900px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.7;
+}
+
+.about-title {
+  font-size: 3rem;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.about-text {
+  font-size: 1.2rem;
+  color: #444;
+  text-align: justify;
+}
+
+
+/* styling for top line */
+.DivOfImageTop{
+  width: 30%;
+  display: inline-block;
+}
+
+/* styling for botom line */
+.DivOfImageBotom{
+  width: 40%;
+  display: inline-block;
+}
+
+/* styling for top line */
+.CenterBotomImages{
+  margin-left: 27%;
+}
+
+/* styling for botom line */
+.CenterTopImages{
+  margin-left: 17%;
+}
+
+.review-section {
+  background: #e8ffe6;
+  padding: 50px 20px;
+  text-align: center;
+  border-radius: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.review-title {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 3vw;
+  margin-bottom: 30px;
+  color: #2e2e2e;
+}
+
+.review-slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  position: relative;
+}
+
+.arrow {
+  font-size: 2.5rem;
+  cursor: pointer;
+  user-select: none;
+  color: #4CAF50;
+  transition: transform 0.3s ease;
+  z-index: 10;
+}
+
+.arrow:hover {
+  transform: scale(1.2);
+}
+
+/* Wrapper for animation */
+.review-box-container {
+  width: 100%;
+  max-width: 500px;
+  overflow: hidden;
+  position: relative;
+}
+
+.review-box {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+  min-height: 200px;
+  position: relative;
+}
+
+.review-stars {
+  font-size: 2rem;
+  color: #FFD700;
+  margin-bottom: 15px;
+}
+
+.review-text {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.reviewer-name {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #444;
+}
+
+/* Optional Image Styling (if used) */
+.content-box img {
+  max-width: 80px;
+  max-height: 80px;
+  border-radius: 50%;
+  margin: 10px auto;
+  object-fit: cover;
+}
+
+.menu-btn { 
+  position: fixed; 
+  top: 15px; 
+  right: 15px; 
+  width: 40px; 
+  height: 40px; 
+  background-color: rgb(80, 80, 248); 
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  cursor: pointer; 
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); 
+  transition: background 0.3s ease, transform 0.4s ease; 
+  z-index: 10000;
+} 
+
+.menu-btn:hover { 
+  background-color: white; 
+} 
+
+/* Spin animation */ 
+.menu-btn.spin { 
+  transform: rotate(360deg); 
+} 
+
+/* Dropdown menu */ 
+.dropdown-menu { 
+  position: fixed; 
+  top: 60px; 
+  right: 15px; 
+  background: white; 
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); 
+  border-radius: 8px; 
+  overflow: hidden; 
+  opacity: 0; 
+  transform: translateY(-10px); 
+  transition: opacity 0.3s ease, transform 0.3s ease; 
+  display: none; 
+  z-index: 10001;
+} 
+
+.dropdown-menu a { 
+  display: block;
+    padding: 10px 20px;
+    text-decoration: solid;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 18px;
+    text-shadow: 0 2px 10px rgba(19, 18, 18, 0.2);
+    color: black;
+    transition: background 0.3s ease;
+} 
+
+
+
+.dropdown-menu a:hover { 
+  background: palegreen; 
+} 
+
+/* Show menu with fade-in and slide-down effect */ 
+.dropdown-menu.show { 
+  display: block; 
+  opacity: 1; 
+  transform: translateY(0); 
+} 
+
+footer {
+  background-color: #ddd;
+  text-align: center;
+  padding: 10px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.a {
+  font-size: 16px;
+}

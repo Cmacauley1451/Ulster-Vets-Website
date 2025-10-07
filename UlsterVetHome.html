@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+    <title>Ulster Veterinary and Care</title>
+
+    <head>
+        <!-- Code to ensure website fits all devices as well as possible, and favicon image. -->
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" type="image/png" href="Images/favicon2.png">
+
+        <!-- CSS and JavaScript/JQuery links -->
+        <link rel="StyleSheet" href="VetHome.css">
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        
+        <script src="VetHome.js" defer></script>
+
+    </head>
+
+    <body>
+        <h2 id="pageTitle">Ulster Veterinary and Care</h2>
+        <img src="Images/UV logo.png" alt="Logo" class="logo">
+
+        <div class="clock" id="digitalClock"></div>
+
+        <div class="speech-bubble"> <p>Keyboard users: Press Tab</p> </div>
+
+        <!-- Code for drop down menu -->
+        <button class="menu-btn" aria-label="Open navigation menu" tabindex="0" aria-expanded="false">☰</button>
+
+        <!-- Dropdown Menu -->
+        <div class="dropdown-menu" id="dropdown" role="menu">
+            <a href="UlsterVetHome.html" role="menuitem">Home</a>
+            <a href="about_us.html" role="menuitem">About Us</a>
+            <a href="vetServices.html" role="menuitem">Our Services</a>
+            <a href="vetBookings.html" role="menuitem">Book Now</a>
+        </div>
+        <!-- Code for drop down menu -->
+
+
+        <img src="Images/Happy_dog.png" id="hapDog">
+
+        <div class="welcomep">
+            <p>Local, affordable and caring, we understand your pet is a valued family member
+                and we treat them as such.
+                <hr>
+                Our veterinarians are trained in caring for a large variety of house pets, we dont stop at cats and dogs!
+
+                <br>
+                <br>
+                <br>
+
+                <a href="about_us.html" class="learnMore">Learn More</a>
+            </p>
+        </div>
+
+        <br>
+
+        <div class="sliderText">
+            <h2>Here at Ulster Veterinary and care, we offer a wide range of services including:</h2>
+        </div>
+        <!-- Code for bullet point list -->
+        <div class="centeredBullets">
+            <ul>
+                <li>Regular walks for your dogs</li>
+                <li>Annual health checks for all pets</li>
+                <li>Ability to leave your pet with us for up to a month</li>
+                <li>Food and water provided</li>
+            </ul>
+        </div>
+
+        <!-- Code for image slider -->
+        <div class="imageSlider">
+            <div class="imageContainer">
+                <img src="Images/sports-woman-park.jpg" id="currentImage" class="sliderImage">
+            </div>
+            <button id="prevButton" onclick="imageSlidePrevious()">Previous</button>
+            <button id="nextButton" onclick="imageSlideNext()">Next</button>
+        </div>
+        <!-- Code for image slider -->
+
+        <div class="sliderText">
+            <h2>Want to learn more about our services?</h2>
+            <a href="vetServices.html" class="learnMore">Click Here</a>
+        </div>
+
+        <br>
+        <br>
+
+        <div class="values">
+            <center><p>Our Values</p></center>
+        </div>
+        <hr>
+
+
+        <div class="container">
+            <div class="rectangle">
+                <img src="Images/VetOwner.jpg" alt="Image 1" class="rectangle-image">
+                <h3>Caring about our pets owners</h3>
+                <p class="rectangle-text">Our priority is with you as much as it is with your pets, we value being affordable and
+                    available at all times for whatever your needs may be.
+                    <br>
+                    <br>
+                    <br>
+                    <a href="vetServices.html" class="valueButton">See Plans</a>
+                </p>
+            </div>
+            <p class="line"></p>
+            <div class="rectangle">
+                <img src="Images/vetQuality.jpg" alt="Image 2" class="rectangle-image">
+                <center><h3>Providing only the best quality healthcare for your pet</h3></center>
+                <p class="rectangle-text">We take healthcare very seriously here at Ulster Vets, treating your pet as if they were
+                    human, we ensure they maintain a long, happy and healthy life.
+                    <br>
+                    <br>
+                    We value variety in those we care for, experienced in birds, rabbits, rats, hamsters, you name it! Our vets have
+                    you covered.
+                </p>
+            </div>
+            <p class="line"></p>
+            <div class="rectangle">
+                <img src="Images/smiley-dog.jpg" alt="Image 3" class="rectangle-image">
+                <h3>Ensuring happiness</h3>
+                <p class="rectangle-text">With our shelters including warm beds, food and water and even play areas, along with our
+                    staff's enthusiasm and caring attitude towards all pets equally, your best friend is sure to want to stay, but
+                    most importantly leaving you happy and content knowing your pet is in good hands.
+                    <br>
+                    <br>
+                    <br>
+                    <a href="vetServices.html" class="valueButton">Learn More</a>
+                </p>
+            </div>
+        </div>
+
+        <hr>
+        <br>
+
+       
+        <center><a href="vetBookings.html" class="booking">Book with us today</a></center>
+
+        <br>
+
+        <footer>
+            <p>&copy; 2025 Ulster Veterinary and Care Services.</p>
+        </footer>
+
+    </body>
+</html>

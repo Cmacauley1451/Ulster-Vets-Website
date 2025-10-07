@@ -1,0 +1,399 @@
+/*Main area*/
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f0f0f0;
+}
+
+main h2{
+    text-align: center;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    background: radial-gradient(lightgreen, rgb(186, 241, 186));
+    height: 80px;
+    text-align: center;
+    font-weight: bold;
+    color: black; /* Improved contrast */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 5px solid rgb(120, 200, 120); 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); 
+    margin: 0px;
+    width: 100%;
+    z-index: 9998;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-top: 5px;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+/* Boxes for our services */
+.service-box {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+    padding: 20px; 
+    background-color: #fff; 
+}
+
+.service-box:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15); 
+}
+
+.service-box img {
+    width: 180px; 
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px; 
+    margin-right: 30px; 
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.15); 
+    transition: transform 0.3s ease;
+}
+
+.service-box img:hover{
+    transform: scale(1.05); 
+}
+
+.service-box div {
+    flex-grow: 1;
+}
+
+.service-box h3 
+/* Darker heading color */{
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #333; /* Darker heading color */
+}
+
+.service-box p
+/* Slightly darker text color */ {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #555; 
+}
+
+#bookNowButton{
+    background-color: #4CAF50; /* Green */
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#bookNowButton:hover{
+    background-color: #f3028e;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .service-box {
+        flex-direction: column; 
+        text-align: center;
+    }
+    /* Center image and add margin */
+    .service-box img {
+        margin: 0 auto 20px;
+    }
+}
+
+footer {
+    background-color: #ddd;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/*Form*/
+.contact-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.contact-box button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.payment-plans {
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.plan-box {
+    display: inline-block;
+    width: 200px;
+    margin: 20px;
+    text-align: center;
+}
+
+.plan-box img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+/*Navigation bar */
+.menu-btn { 
+    position: fixed; 
+    top: 15px; 
+    right: 15px; 
+    width: 40px; 
+    height: 40px; 
+    background-color: rgb(80, 80, 248);
+    border-radius: 50%; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    cursor: pointer; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); 
+    transition: background 0.3s ease, transform 0.4s ease; 
+} 
+
+.menu-btn:hover { 
+    background-color: white; 
+} 
+
+.menu-btn.spin { 
+    transform: rotate(360deg); 
+} 
+
+
+.dropdown-menu { 
+    position: fixed; 
+    top: 60px; 
+    right: 15px; 
+    background: white; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2); 
+    border-radius: 8px; 
+    overflow: hidden; 
+    opacity: 0; 
+    transform: translateY(-10px); 
+    transition: opacity 0.3s ease, transform 0.3s ease; 
+    display: none; 
+} 
+.dropdown-menu a { 
+    display: block; 
+    padding: 10px 20px; 
+    text-decoration: none; 
+    color: black; 
+    transition: background 0.3s ease; 
+    font-size: 18px;
+} 
+.dropdown-menu a:hover { 
+    background: palegreen; 
+} 
+ 
+.dropdown-menu.show { 
+    display: block; 
+    opacity: 1; 
+    transform: translateY(0); 
+} 
+.slideshow-section {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.slideshow-container {
+    position: relative;
+    width: 600px; /* Increased width */
+    margin: auto;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 450px; /* Increased height */
+    object-fit: cover;
+}
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%; 
+    transform: translateY(-50%); 
+    width: auto;
+    padding: 8px 16px;
+    background-color: rgba(116, 124, 133, 0.7);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.prev {
+    left: 10px; 
+}
+
+.next {
+    right: 10px; 
+}
+
+.prev:hover, .next:hover {
+    background-color: #747c85;
+}
+
+/* Payment Plans Images */
+.plan-box img {
+    width: 150px; 
+    height: 150px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border: 1px solid black;
+}
+
+
+.header-content {
+    position: relative; 
+}
+
+
+.accessibility-button {
+    position: fixed;
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10000;
+    margin-left: 900px;
+}
+body.high-contrast {
+    background-color: black; 
+    color: white; 
+}
+
+body.high-contrast a {
+    color: lightblue; 
+}
+
+body.high-contrast .service-box {
+    border-color: gray; 
+}
+
+body.high-contrast .contact-box,
+body.high-contrast .payment-plans,
+body.high-contrast section {
+    background-color: #222; 
+}
+
+body.high-contrast .contact-box input,
+body.high-contrast .contact-box textarea {
+    background-color: #333; 
+    color: white;
+    border-color: #555;
+}
+
+body.high-contrast .contact-box button {
+    background-color: #29ea26; 
+    color: white;
+}
+
+body.high-contrast .slideshow-container {
+    background-color: #222;
+}
+
+body.high-contrast .prev, body.high-contrast .next {
+    background-color: #333;
+}
+
+/* animation feature*/
+
+button {
+    background-color: #4CAF50;
+    transition: background-color 0.3s ease; 
+}
+button:hover {
+    background-color: #f3028e;
+}
+/*Logo*/
+.header-logo {
+    position: fixed; /* Positions it relative to the document */
+    top: 0; /* Aligns logo to the top of the page */
+    left: 0; /* Aligns logo to the left of the page */
+    width: 100px;
+    height: auto; 
+    z-index: 10001;
+    margin-top: -10px;
+}
+
+/*Borders aroud each section*/
+main section {
+    border: 2px solid #bbb; 
+    border-radius: 10px; 
+    margin: 20px 10px; 
+    padding: 20px; 
+    box-sizing: border-box; 
+}
+
+.contact-box {
+    border: 2px solid #bbb; /
+}
+
+.slideshow-section{
+    border: 2px solid #bbb; 
+}
+
+
+main section:hover {
+    border-color: #aaa; 
+}

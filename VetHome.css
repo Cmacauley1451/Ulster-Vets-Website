@@ -1,0 +1,391 @@
+
+
+
+/* Code for design of web page banner */
+#pageTitle {
+    position: fixed;
+    top: 0;
+    background: radial-gradient(lightgreen, rgb(186, 241, 186));
+    height: 80px;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    color: black; /* Improved contrast */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 5px solid rgb(120, 200, 120); 
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2); 
+    margin: 0px;
+    width: 100%;
+    z-index: 9998;
+
+}
+
+.logo {
+    position: fixed; /* Positions it relative to the document */
+    top: 0; /* Aligns logo to the top of the page */
+    left: 0; /* Aligns logo to the left of the page */
+    width: 100px;
+    height: auto; 
+    z-index: 10001;
+    margin-top: -10px;
+}
+
+/* Speech bubble code for accessibility */
+.speech-bubble {
+    position:absolute;
+    top: 100px;
+    right: 10px;
+    background-color: lightgrey;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+    color: black;
+    display: inline-block;
+}
+
+.speech-bubble::after {
+    content: '';
+    position: absolute;
+    top: -10px; /* Position the tail above the bubble */
+    left: 85%;
+    transform: translateX(-85%);
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid lightgrey;
+}
+
+.clock {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 5px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 10002;
+    position: fixed;
+    margin-right: 150px;
+}
+
+
+#hapDog {
+    position: absolute;
+    display: block;
+    margin: 0;
+    top: 36px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+/* welcoming paragraph with margin set so dog image sits atop it */
+.welcomep {
+    text-align: center;
+    font-size: 32px;
+    font-family: sans-serif;
+    background: linear-gradient(135deg, rgb(60, 60, 230), rgb(100, 100, 255));
+    color: white;
+    height: auto;
+    padding: 60px 40px;
+    margin-top: 350px;
+    border: 3px solid rgb(4, 21, 133);
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    width: 80%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Line Break code for cool seperation effect */
+.welcomep hr {
+    border: none;
+    height: 2px;
+    width: 60%;
+    background: linear-gradient(to right, green, lightgreen, cyan);
+    margin: 30px auto; 
+    border-radius: 50px;
+    box-shadow: 0px 2px 5px rgba(0, 255, 0, 0.3);
+}
+
+.learnMore {
+    background: linear-gradient(lightgreen, rgb(186, 241, 186));
+    border-style: solid;
+    border-radius: 5px;
+    color: black;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(1, 50, 1, 0.2);
+    text-decoration: none;
+    font-size: 32px;
+    padding: 10px 20px;
+}
+.learnMore:hover {
+    background: lightgrey;
+}
+
+
+.sliderText {
+    text-align: center;
+}
+
+.centeredBullets {
+    margin-left: 40%;
+    font-size: 20px;
+}
+
+body {
+    margin: 0px; /* Ensure web page banner stretches the whole way from left to right */
+    background-image: url("Images/Background_Image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Code for dropdown menu navigation */
+
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: 40px;
+    height: 40px;
+    background-color: rgb(80, 80, 248);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    transition: background 0.3s ease, transform 0.4s ease;
+    z-index: 9999;
+}
+
+.menu-btn:hover {
+    background-color: white;
+}
+
+.menu-btn:focus {
+    outline: 3px solid #4d90fe;  /* Blue color for focus outline */
+    outline-offset: 2px;
+}  
+
+/* Spin animation */
+.menu-btn.spin {
+    transform: rotate(360deg);
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    position: fixed;
+    top: 60px;
+    right: 15px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    display: none;
+    z-index: 10000;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 20px;
+    text-decoration: solid;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    font-size: 18px;
+    text-shadow: 0 2px 10px rgba(19, 18, 18, 0.2);
+    color: black;
+    transition: background 0.3s ease;
+}
+
+.dropdown-menu a:hover {
+    background: palegreen;
+}
+
+/* Show menu with fade-in and slide-down effect */
+.dropdown-menu.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+/* End of code for dropdown menu navigation */
+
+.imageSlider {
+    position: relative;
+    width: 80%; /* Adjust width relative to the page */
+    max-width: 800px; /* Set a maximum width */
+    margin: 20px auto; /* Center the slider */
+    overflow: hidden;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.imageContainer {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.sliderImage {
+    width: 100%;
+    display: block;
+    border-radius: 10px; /* Match the slider's rounded corners*/
+}
+
+.imageSlider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6); /* Slightly darker background */
+    color: white;
+    border: none;
+    padding: 12px 18px; /* Slightly larger buttons */
+    cursor: pointer;
+    font-size: 16px; /* Larger font */
+    border-radius: 5px; /* Button rounded corners */
+    transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.imageSlider button:hover {
+    background-color: rgba(0, 0, 0, 0.8); /* Darker on hover */
+}
+
+#prevButton {
+    left: 10px;
+}
+
+#nextButton {
+    right: 10px;
+}
+
+/* Optional: Add a loading indicator for smoother transitions */
+.imageSlider img:not(:loaded) {
+    background-color: #f0f0f0; /* Placeholder background */
+    min-height: 200px; /* Prevent layout shift */
+}
+
+/* Code for our values */
+.values {
+    font-size: 32px;
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+}
+
+.rectangle {
+    width: 250px;
+    height: 500px;
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    opacity: 0; /* Initially hidden */
+    transform: translateY(50px); /* Initial position off-screen */
+    transition: opacity 2s ease-in, transform 2s ease-in;
+}
+
+.rectangle.visible {
+    opacity: 1; /* Fade in */
+    transform: translateY(0); /* Slide in */
+}
+
+.rectangle-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.rectangle-text {
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+}
+
+.line {
+    width: 2px;
+    height: 300px; 
+    background: linear-gradient(black, grey, grey, black);
+    border-radius: 5px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.valueButton {
+    background: linear-gradient(lightgreen, rgb(186, 241, 186));
+    border-style: solid;
+    border-radius: 5px;
+    color: black;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(1, 50, 1, 0.2);
+    text-decoration: none;
+    font-size: 28px;
+    padding: 10px 20px;
+    width: 70%;
+
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+}
+.valueButton:hover {
+    background: lightgrey;
+}
+
+.booking {
+    background: linear-gradient(lightblue, rgb(36, 176, 176), rgb(98, 146, 161));
+    border-style: solid;
+    border-radius: 5px;
+    color: black;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(1, 50, 1, 0.2);
+    text-decoration: none;
+    font-size: 32px;
+    padding: 10px 20px;
+    display: inline-block;
+    
+    /* Initially hide the button */
+    opacity: 0;
+    transform: translateX(400px);
+    transition: opacity 1s ease-in, transform 1s ease-in;
+}
+
+.booking:hover {
+    background: lightgrey;
+}
+
+/* Class to trigger fade-in */
+.fade-in {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+footer {
+    background-color: #ddd;
+    text-align: center;
+    padding: 10px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

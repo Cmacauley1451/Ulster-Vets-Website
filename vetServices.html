@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Images/favicon2.png">
+    <meta name="description" content="Ulster Veterinary and Care Services">
+    <link rel="stylesheet" href="vetServices.css">
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="vetServices.js"></script>
+    <title>Ulster Veterinary and Care Services</title>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="left-content">
+                <h1>Ulster Veterinary and Care</h1>
+                <p>Providing exceptional care for your beloved pets</p>
+            </div>
+            
+            <div class="right-content">
+                <button class="menu-btn">☰</button>
+                <div id="dropdown" class="dropdown-menu">
+                    <a href="UlsterVetHome.html">Home</a>
+                    <a href="about_us.html">About Us</a>
+                    <a href="vetServices.html">Our Services</a>
+                    <a href="vetBookings.html">Book Now</a>
+                </div>
+            </div>
+        </div>
+
+        <img src="Images/UV logo.png" alt="Clinic Logo" class="header-logo">
+        <button id="highContrastButton" class="accessibility-button">High Contrast</button>
+    </header>
+
+    <main>
+        <section>
+            <br>
+            <br>
+            <h2>Our Services</h2>
+            <div class="service-box">
+                <img src="Images/petcare.jpg" alt="Pet Care">
+                <div>
+                    <h3>Pet Care</h3>
+                    <p>We offer various services to leave your pets feeling good as new. Book them in for a luxury overnight stay, a day play, or a 15-minute checkup.</p>
+                </div>
+            </div>
+            <div class="service-box">
+                <img src="Images/play area.jpg" alt="Play Area">
+                <div>
+                    <h3>Play Area</h3>
+                    <p>Our state of the art pet play area allows your pets to socialise and exercise in both a safe and fun environment. All play sessions and activities specifically tailored to different breeds and sizes. This area is also monitored closely by our traned staff</p>
+                </div>
+            </div>
+            <div class="service-box">
+                <img src="Images/surgical.jpg" alt="Surgical Services">
+                <div>
+                    <h3>Surgical Services</h3>
+                    <p>Experienced Vetinarians with years of training thare qualified in pet surguries and will be prioritising your pet's safety and comfort.</p>
+                </div>
+            </div>
+            <div class="service-box">
+                <img src="Images/dental.jpg" alt="Dental Care">
+                <div>
+                    <h3>Dental Care</h3>
+                    <p>We provide professional dental cleanings and treatments to maintain your pet's oral health and prevent dental diseases.</p>
+                </div>
+            </div>
+            <div class="service-box">
+                <img src="Images/Cat.JPEG" alt="Animals/Pets">
+                <div>
+                    <h3>Animals/Pets</h3>
+                    <p>We cater to lots of different animals and pets at Ulster Vetinary including 
+                    Horses,Cats,Lizards,Cattle,Hamsters,Parrots,Goats,Dogs,Rabbits,Snakes,Sheep,Guinea pigs,Pigs,Turtles,Ferrets. Book your free first consultation here!</p>
+                    <a href="vetBookings.html" id="bookNowButton">Book Now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="slideshow-section">
+            <h2>Payment Plans</h2>
+            <div class="slideshow-container">
+                <div class="slide">
+                    <img src="Images/realbasic.png.png" alt="Slide 1">
+                </div>
+                <div class="slide">
+                    <img src="Images/Real standard.png.png" alt="Slide 2">
+                </div>
+                <div class="slide">
+                    <img src="Images/Realpremium.png.png" alt="Slide 3">
+                </div>
+                <a class="prev" onclick="plusSlides(-1)">❮</a>
+                <a class="next" onclick="plusSlides(1)">❯</a>
+            </div>
+        </section>
+        <section class="contact-box">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <span id="nameError" class="error"></span>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <span id="emailError" class="error"></span>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <span id="messageError" class="error"></span>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ulster Veterinary and Care Services.</p>
+    </footer>

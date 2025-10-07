@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Navigation System</title>
+        <link rel="icon" href="Images/favicon2.png" type="image/x-icon">
+        <link rel="stylesheet" href="vetBookings.css"> 
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+        <script src="vetBookings.js"></script>
+    </head>
+    <body>
+        <div class="header">
+            <img src="Images/UV logo.png" alt="Ulster Veterinary and Care Logo">
+            <h1>Ulster Veterinary and Care</h1>
+        </div>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+        <div class="dropdown-menu" id="dropdown">
+            <a href="UlsterVetHome.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="vetServices.html">Our Services</a>
+            <a href="vetBookings.html">Book Now</a>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <div class="appointment-form">
+            <h2>Book an Appointment</h2>
+            <form id="appointmentForm">
+                <label>Name:</label>
+                <input type="text" id="name" required><br>
+                <label>Email:</label>
+                <input type="email" id="email" required><br>
+                <label>Phone:</label>
+                <input type="tel" id="phone" required><br>
+                <label>Date:</label>
+                <input type="date" id="appointment-date" required><br>
+                <label for="appointment-time">Time:</label>
+                <div id="custom-time-picker" style="display: flex; align-items: center; gap: 5px;">
+                    <button type="button" id="decrease-time">▼</button>
+                    <input type="text" id="appointment-time" name="time" readonly style="width: 80px; text-align: center;" />
+                    <button type="button" id="increase-time">▲</button>
+                </div>
+                <select id="pet">
+                    <option>Dog</option>
+                    <option>Cat</option>
+                    <option>Rabbit</option>
+                    <option>Guinea Pig</option>
+                </select><br>
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset-btn">Reset</button>
+            </form>
+
+            <button id="viewAppointmentsBtn">View My Appointments</button>
+            <div id="appointmentsList" style="margin-top: 10px;"></div>
+        </div>
+
+        <script src="java.js"></script>
+    </body>
+</html>
